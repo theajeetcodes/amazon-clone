@@ -41,3 +41,7 @@
     box-sizing: border-box;
     white-space: nowrap;
 }
+
+.snav-div > div:hover {
+    border-color: #ffffff;
+}
