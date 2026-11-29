@@ -1,0 +1,26 @@
+const productList = [
+    {
+        id: 1,
+        title: "Wireless BlueTooth Headphones",
+        price: "₹1,499",
+        image: "assets/products/headphones.png",
+        badge: "Best Seller"
+    },
+
+]
+
+function createProductEl(tag, className, text = "") {
+    const el = document.createElement(tag);
+    if (className) el.className = className;
+    if (text) el.textContent = text;
+    return el;
+}
+
+function createProductCard(product) {
+    const card = createProductEl("div", "product-card");
+
+    if (product.badge) {
+        const badge = createProductEl("span", "product-badge", product.badge);
+        card.appendChild(badge);
+    }
+}
