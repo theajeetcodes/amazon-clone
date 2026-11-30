@@ -23,4 +23,8 @@ function createProductCard(product) {
         const badge = createProductEl("span", "product-badge", product.badge);
         card.appendChild(badge);
     }
+
+    const img = createProductEl("img", "product-img");
+    img.src = product.image;
+    img.alt = product.title;
 }
