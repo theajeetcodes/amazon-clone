@@ -27,4 +27,7 @@ function createProductCard(product) {
     const img = createProductEl("img", "product-img");
     img.src = product.image;
     img.alt = product.title;
+
+    const title =createProductEl("h3", "product-title", product.title);
+    const price = createProductEl("p", "product-price", product.price);
 }
