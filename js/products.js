@@ -31,4 +31,8 @@ function createProductCard(product) {
     const title = createProductEl("h3", "product-title", product.title);
     const price = createProductEl("p", "product-price", product.price);
     const btn = createProductEl("button", "product-btn", "Add to Cart");
+
+    btn.addEventListener("click", () => {
+        console.log("Added to cart:", product.title);
+    });
 }
