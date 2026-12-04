@@ -35,4 +35,7 @@ function createProductCard(product) {
     btn.addEventListener("click", () => {
         console.log("Added to cart:", product.title);
     });
+
+    card.append(img, title, price, btn);
+    return card;         
 }
