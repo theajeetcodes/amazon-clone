@@ -39,3 +39,14 @@ function createProductCard(product) {
     card.append(img, title, price, btn);
     return card;         
 }
+
+function renderProducts(parent, items) {
+    const grid = createProductEl("div", "products-grid");
+
+    items.forEach((product) => {
+        const card = createProductCard(product);
+        grid.appendChild(card);
+    });
+
+    parent.appendChild(grid);
+}
