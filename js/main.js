@@ -6,6 +6,7 @@ body.appendChild(app);
 
 createNavbar(app);
 createSnav(app);
+renderProducts(app, productList);
 
 
 
