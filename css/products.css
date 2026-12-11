@@ -47,3 +47,11 @@
     padding: 8px;
     margin-bottom: 12px;
 }
+
+.product-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: #111827;
+    margin: 00 8px;
+    line-height: 1.4;
+}
