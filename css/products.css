@@ -75,3 +75,7 @@
     cursor: pointer;
     transition: background-color 0.2s ease;
 }
+
+.product-btn:hover {
+    background-color: #f7ca00;
+}
