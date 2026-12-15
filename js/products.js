@@ -7,6 +7,14 @@ const productList = [
         badge: "Best Seller"
     },
 
+    {
+        id: 2,
+        title: "Smart Phone",
+        price: "₹10,999",
+        image: "",
+        badge: ""
+    },
+
 ]
 
 function createProductEl(tag, className, text = "") {
