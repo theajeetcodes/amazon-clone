@@ -15,6 +15,14 @@ const productList = [
         badge: ""
     },
 
+    {
+        id: 3,
+        title: "Shirt",
+        price: "₹499",
+        image: "",
+        badge: ""
+    },
+
 ]
 
 function createProductEl(tag, className, text = "") {
