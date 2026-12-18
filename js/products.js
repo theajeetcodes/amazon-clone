@@ -25,8 +25,16 @@ const productList = [
 
     {
         id: 4,
-        title : "Watch",
+        title: "Watch",
         price: "₹299",
+        image: "",
+        badge: ""
+    },
+
+    {
+        id: 5,
+        title: "Books",
+        price: "₹99",
         image: "",
         badge: ""
     },
