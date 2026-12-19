@@ -39,6 +39,14 @@ const productList = [
         badge: ""
     },
 
+    {
+        id: 6,
+        title: "Computer",
+        price: "₹11,999",
+        image: "",
+        badge: ""
+    },
+
 ]
 
 function createProductEl(tag, className, text = "") {
