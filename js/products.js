@@ -47,6 +47,14 @@ const productList = [
         badge: ""
     },
 
+    {
+        id: 7,
+        title: "Hand Wash",
+        price: "₹299",
+        image: "",
+        badge: ""
+    },
+
 ]
 
 function createProductEl(tag, className, text = "") {
