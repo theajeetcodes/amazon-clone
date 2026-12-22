@@ -63,6 +63,14 @@ const productList = [
         badge: ""
     },
 
+    {
+        id: 9,
+        title: "Cookware",
+        price: "₹299",
+        image: "",
+        badge: ""
+    },
+
 ]
 
 function createProductEl(tag, className, text = "") {
