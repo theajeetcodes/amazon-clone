@@ -1,9 +1,9 @@
 const productList = [
     {
         id: 1,
-        title: "Wireless BlueTooth Headphones",
+        title: "Wireless BlueTooth",
         price: "₹1,499",
-        image: "assets/products/headphones.png",
+        image: "assets/images/wirelessbluethooth.jpg",
         badge: "Best Seller"
     },
 
@@ -11,7 +11,7 @@ const productList = [
         id: 2,
         title: "Smart Phone",
         price: "₹10,999",
-        image: "",
+        image: "assets/images/smartphone.jpg",
         badge: ""
     },
 
