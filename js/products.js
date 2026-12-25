@@ -17,10 +17,10 @@ const productList = [
 
     {
         id: 3,
-        title: "Shirt",
+        title: "Starting Shirt",
         price: "₹499",
-        image: "",
-        badge: ""
+        image: "assets/images/shirt.jpg",
+        badge: "Trending"
     },
 
     {
