@@ -27,8 +27,8 @@ const productList = [
         id: 4,
         title: "Watch",
         price: "₹299",
-        image: "",
-        badge: ""
+        image: "assets/images/watch.jpg",
+        badge: "Best Seller"
     },
 
     {
