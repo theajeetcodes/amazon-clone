@@ -41,10 +41,10 @@ const productList = [
 
     {
         id: 6,
-        title: "Computer",
+        title: "PC",
         price: "₹11,999",
-        image: "",
-        badge: ""
+        image: "assets/images/pc.jpg",
+        badge: "Trending"
     },
 
     {
