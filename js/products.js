@@ -51,7 +51,7 @@ const productList = [
         id: 7,
         title: "Hand Wash",
         price: "₹299",
-        image: "",
+        image: "assets/images/handwash.jpg",
         badge: ""
     },
 
