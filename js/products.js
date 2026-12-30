@@ -59,7 +59,7 @@ const productList = [
         id: 8,
         title: "Clothes",
         price: "₹599",
-        image: "",
+        image: "assets/images/clothes.jpg",
         badge: ""
     },
 
