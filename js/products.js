@@ -67,7 +67,7 @@ const productList = [
         id: 9,
         title: "Cookware",
         price: "₹299",
-        image: "",
+        image: "assets/images/cookware.jpg",
         badge: ""
     },
 
