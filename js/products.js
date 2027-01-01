@@ -75,7 +75,7 @@ const productList = [
         id: 10,
         title: "Candles",
         price: "₹59",
-        image: "",
+        image: "assets/images/candel.jpg",
         badge: ""
     },
 
