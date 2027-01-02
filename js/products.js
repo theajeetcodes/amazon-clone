@@ -113,12 +113,17 @@ function createProductCard(product) {
 }
 
 function renderProducts(parent, items) {
+    const section = createProductEl("div", "products-section");
+
     const grid = createProductEl("div", "products-grid");
 
     items.forEach((product) => {
         const card = createProductCard(product);
         grid.appendChild(card);
     });
+
+    const prevBtn = createProductEl("button", "slider-btn prev-btn", "<");
+    const nextBtn = createProductEl("button", "slider-btn next-btn", ">");
 
     parent.appendChild(grid);
 }
